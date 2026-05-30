@@ -1,0 +1,17 @@
+{
+  "name": "lc79⁰",
+  "version": "1.0.0",
+  "description": "Hệ thống phân tích kết quả LC79 Tài Xỉu AI v2026",
+  "main": "ttlc.js",
+  "scripts": {
+    "start": "node ttlc.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  },
+  "author": "Admin @thanhnhatx",
+  "license": "ISC"
+)
